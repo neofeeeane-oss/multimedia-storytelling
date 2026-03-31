@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maloti Memories - Multimedia Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Maloti Memories</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Introduction</a></li>
+                <li><a href="categories.html" class="nav-link">Background</a></li>
+                <li><a href="article.html" class="nav-link active">Gallery</a></li>
+                <li><a href="multimedia.html" class="nav-link">Interviews</a></li>
+                <li><a href="contact.html" class="nav-link">References</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/1920/1080?random=104');">
+        <div class="hero-content">
+            <h1>Interactive Gallery</h1>
+            <p>350+ curated images spanning 150 years of mountain life</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="story-section" id="gallery">
+            <h2>Visual Archive</h2>
+            <div class="story-gallery">
+                <figure class="story-card">
+                    <img src="https://picsum.photos/500/350?random=105" alt="1890s Basotho warriors">
+                    <figcaption>1890s - Gun War Warriors</figcaption>
+                </figure>
+                <figure class="story-card">
+                    <img src="https://picsum.photos/500/350?random=106" alt="1960s Independence">
+                    <figcaption>1966 - Independence Day Celebrations</figcaption>
+                </figure>
+                <figure class="story-card">
+                    <img src="https://picsum.photos/500/350?random=107" alt="Modern shepherds">
+                    <figcaption>2024 - Highland Shepherds</figcaption>
+                </figure>
+                <figure class="story-card">
+                    <img src="https://picsum.photos/500/350?random=108" alt="Traditional ceremony">
+                    <figcaption>Current - Initiation Ceremony</figcaption>
+                </figure>
+                <figure class="story-card">
+                    <video controls style="width: 100%; height: 350px; object-fit: cover;">
+                        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>Mountain Time-Lapse</figcaption>
+                </figure>
+            </div>
+
+            <div class="story-card" style="grid-column: 1 / -1; margin-top: 4rem; text-align: center;">
+                <h2>Interactive Timeline</h2>
+                <p>Scroll through 150 years of Maloti mountain history</p>
+                <iframe src="https://embed.timeline.knightlab.com/embed/v2.22.1/?source=1ZExGfOezv0sN5ZExGfOezv0sN5ZExGfOezv0sN&amp;font=Default&amp;lang=en&amp;initial_zoom=2&amp;height=650" width="100%" height="650" webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder="0"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="categories.html" style="color: var(--text-primary);">← Background</a> | <a href="multimedia.html" style="color: var(--text-primary);">Next: Interviews</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

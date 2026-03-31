@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maloti Memories - Background Information</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Maloti Memories</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Introduction</a></li>
+                <li><a href="categories.html" class="nav-link active">Background</a></li>
+                <li><a href="article.html" class="nav-link">Gallery</a></li>
+                <li><a href="multimedia.html" class="nav-link">Interviews</a></li>
+                <li><a href="contact.html" class="nav-link">References</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/1920/1080?random=102');">
+        <div class="hero-content">
+            <h1>Historical Background</h1>
+            <p>Understanding the context behind Lesotho's mountain stories</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="story-section">
+            <h2>Lesotho's Formation</h2>
+            <div class="story-grid">
+                <article class="story-card">
+                    <img src="https://picsum.photos/600/400?random=103" alt="King Moshoeshoe I">
+                    <h3>King Moshoeshoe I (1786-1870)</h3>
+                    <p>The visionary leader who united clans against Zulu and Boer threats, creating the mountain fortress nation.</p>
+                </article>
+                <article class="story-card">
+                    <video controls style="width: 100%; height: 250px; object-fit: cover;">
+                        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                    </video>
+                    <h3>The Great Trek Invasions</h3>
+                    <p>Boer farmers vs mountain warriors - how geography shaped a nation's destiny.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="story-section">
+            <h2>Key Timeline</h2>
+            <table style="width: 100%; background: var(--glass-bg); border-radius: 25px; overflow: hidden; border: var(--border-glow); box-shadow: var(--shadow-neon);">
+                <thead>
+                    <tr style="background: var(--secondary-gradient);">
+                        <th style="padding: 2rem 1.5rem; text-align: left;">Year</th>
+                        <th style="padding: 2rem 1.5rem; text-align: left;">Event</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 2rem 1.5rem; border-bottom: var(--border-glow);">1824</td>
+                        <td style="padding: 2rem 1.5rem;">Moshoeshoe unites clans at Butha-Buthe</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 2rem 1.5rem; border-bottom: var(--border-glow);">1868</td>
+                        <td style="padding: 2rem 1.5rem;">British Protectorate established</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 2rem 1.5rem; border-bottom: var(--border-glow);">1966</td>
+                        <td style="padding: 2rem 1.5rem;">Independence achieved</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="index.html" style="color: var(--text-primary);">← Introduction</a> | <a href="article.html" style="color: var(--text-primary);">Next: Gallery</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

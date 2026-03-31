@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maloti Memories - Interviews</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Maloti Memories</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Introduction</a></li>
+                <li><a href="categories.html" class="nav-link">Background</a></li>
+                <li><a href="article.html" class="nav-link">Gallery</a></li>
+                <li><a href="multimedia.html" class="nav-link active">Interviews</a></li>
+                <li><a href="contact.html" class="nav-link">References</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/1920/1080?random=110');">
+        <div class="hero-content">
+            <h1>Voices of the Mountains</h1>
+            <p>30+ interviews with elders, historians, artists preserving Lesotho heritage</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="story-section" id="interviews">
+            <h2>Featured Interviews</h2>
+            <div class="story-grid">
+                <article class="story-card">
+                    <video controls style="width: 100%; height: 300px; object-fit: cover;">
+                        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                    </video>
+                    <h3>Ntate Bereng (82)</h3>
+                    <p>"The mountains have ears. They remember every promise made."<br><em>Semonkong Elder, 2024</em></p>
+                </article>
+                <article class="story-card">
+                    <audio controls style="width: 100%; margin: 2rem 0;">
+                        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+                    </audio>
+                    <h3>M'e Mantsopa (67)</h3>
+                    <p>Master weaver demonstrates Basotho blanket patterns. "Each color tells a story."</p>
+                </article>
+            </div>
+
+            <div class="story-card" style="text-align: center; grid-column: 1/-1;">
+                <h2>Complete Interview Archive</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                    <div style="background: var(--glass-bg); padding: 2rem; border-radius: 20px; border: var(--border-glow);">
+                        <h4>Traditional Medicine (2024)</h4>
+                        <p>Gogo Maphatlala shares highland healing plants</p>
+                    </div>
+                    <div style="background: var(--glass-bg); padding: 2rem; border-radius: 20px; border: var(--border-glow);">
+                        <h4>Star Navigation (2023)</h4>
+                        <p>Shepherds read constellations for migration routes</p>
+                    </div>
+                    <div style="background: var(--glass-bg); padding: 2rem; border-radius: 20px; border: var(--border-glow);">
+                        <h4>Water Spirits (2024)</h4>
+                        <p>Maletsunyane Falls guardian mythology</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="article.html" style="color: var(--text-primary);">← Gallery</a> | <a href="contact.html" style="color: var(--text-primary);">Next: References</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
